@@ -1,0 +1,2 @@
+# No third-party dependencies are required.
+# The script uses only Python's standard library.
